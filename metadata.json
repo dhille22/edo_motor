@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Edo Motor Jambi - Workshop Management",
+  "description": "A web-based information system for managing spare parts inventory, service history, and customer loyalty for the Edo Motor Jambi workshop. This application allows admins to manage all operational data, owners to view reports, and customers to check their loyalty status.",
+  "requestFramePermissions": []
+}
